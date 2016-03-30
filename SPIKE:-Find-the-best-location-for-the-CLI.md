@@ -50,6 +50,20 @@ This option would move all functionality for commissaire CLI into the ```atomic`
 ### Cons
 - commissaire itself would be CLI-less by default (administrators would use ```curl``` or another http client)
 
+
+## 4. No dedicated command
+
+This option would move all functionality for commissaire CLI and expect users to use an http client.
+
+### Pros
+- Least amount of development work
+- Would help expose the calls directly to users
+
+### Cons
+- Not user friendly
+- Harder to document since different clients have different command line switches
+- Harder to debug user problems
+
 # If ```commctl``` continues to live
 If ```commctl``` continues to live it should be split out from the main ```commissaire``` source. There will be use cases where someone will want to install the client but not want to install the server.
 
