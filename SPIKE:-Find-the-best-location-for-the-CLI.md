@@ -27,6 +27,9 @@ This option would continue the current strategy. ```commctl``` would be the one 
 
 This option would continue with ```commctl``` development but add a pass through from the ```atomic``` command. It would also need to follow the same patterns as the ```atomic``` command. This could be done in two phases: make ```commctl``` similar to ```atomic```, add pass through in follow on work.
 
+This could be implemented either as a literal pass through to the binary or as an import of the ```commctl``` parser followed by using it in an ```atomic``` subparser.
+
+
 ### Pros
 - Location of **main** CLI development stays the same
 - Does not require the ```atomic``` command
